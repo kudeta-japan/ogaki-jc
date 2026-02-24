@@ -127,7 +127,7 @@ document.addEventListener('DOMContentLoaded', function() {
         try {
             // TODO: ここに送信先のAPIエンドポイントまたはフォームサービスURLを設定してください
             // 例: Formspree, Google Apps Script, 自前のAPIなど
-            const formActionUrl = ''; // ← ここに送信先URLを設定
+            const formActionUrl = 'https://formspree.io/f/mqedwlor';
 
             if (!formActionUrl) {
                 // 送信先が設定されていない場合の処理
