@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AIとクリエイティブで大垣・西美濃の未来をハックする戦略会議。最新技術を武器に、地域をアップデートする。">
+    <title>AIとクリエイティブで大垣・西美濃の未来をハックする！ | 大垣青年会議所</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+:root{--bg-deep:#0f0f1a;--bg-dark:#1a1a2e;--bg-section:#16213e;--accent-cyan:#00d4ff;--accent-purple:#7b2cbf;--accent-purple-light:#9d4edd;--text-primary:#fff;--text-secondary:#e0e0e0;--text-muted:#b0b0b0;--border-color:rgba(0,212,255,.3);--shadow-glow:0 0 20px rgba(0,212,255,.3);--shadow-glow-strong:0 0 30px rgba(0,212,255,.5);--font-family:'Noto Sans JP',sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--font-family);font-weight:400;color:var(--text-primary);background:var(--bg-deep);line-height:1.7;overflow-x:hidden}
+.container{max-width:1200px;margin:0 auto;padding:0 20px}
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:80px 20px;overflow:hidden;background:linear-gradient(135deg,var(--bg-deep) 0%,var(--bg-dark) 50%,var(--bg-section) 100%)}
+.hero-bg-decoration{position:absolute;top:0;left:0;right:0;bottom:0;background:radial-gradient(circle at 20% 30%,rgba(0,212,255,.1) 0%,transparent 50%),radial-gradient(circle at 80% 70%,rgba(123,44,191,.1) 0%,transparent 50%);pointer-events:none;z-index:0}
+.hero-bg-decoration::before{content:'';position:absolute;inset:0;background-image:repeating-linear-gradient(0deg,transparent,transparent 2px,rgba(0,212,255,.03) 2px,rgba(0,212,255,.03) 4px);opacity:.5}
+.hero .container{position:relative;z-index:1}
+.hero-title{font-size:clamp(2rem,5vw,3.5rem);font-weight:700;line-height:1.3;margin-bottom:24px;color:var(--text-primary);text-shadow:0 0 20px rgba(0,212,255,.5);letter-spacing:.05em}
+.hero-subtitle{font-size:clamp(1rem,2.5vw,1.5rem);font-weight:400;color:var(--text-secondary);max-width:800px;margin:0 auto}
+.theme{padding:60px 20px;background:var(--bg-dark);text-align:center;border-top:1px solid var(--border-color);border-bottom:1px solid var(--border-color)}
+.theme-text{font-size:clamp(1.5rem,3vw,2.5rem);font-weight:700;color:var(--text-primary);letter-spacing:.1em}
+.theme-x{color:var(--accent-cyan);margin:0 16px;font-size:1.2em}
+.target{padding:80px 20px;background:var(--bg-deep)}
+.section-title{font-size:clamp(1.75rem,4vw,2.5rem);font-weight:700;text-align:center;margin-bottom:48px;color:var(--text-primary);display:inline-block;width:100%}
+.section-title::after{content:'';display:block;width:60px;height:3px;background:linear-gradient(90deg,transparent,var(--accent-cyan),transparent);margin:16px auto 0}
+.target-list{list-style:none;max-width:900px;margin:0 auto}
+.target-item{display:flex;align-items:flex-start;padding:24px;margin-bottom:20px;background:rgba(0,212,255,.05);border:1px solid var(--border-color);border-radius:8px;transition:all .3s ease}
+.target-item:hover{background:rgba(0,212,255,.1);border-color:var(--accent-cyan);box-shadow:var(--shadow-glow);transform:translateX(8px)}
+.target-icon{color:var(--accent-cyan);font-size:1.2rem;margin-right:16px;flex-shrink:0;margin-top:2px}
+.target-text{color:var(--text-secondary);font-size:clamp(.95rem,2vw,1.1rem);line-height:1.8}
+.catchphrase{padding:80px 20px;background:linear-gradient(135deg,var(--bg-dark) 0%,var(--bg-section) 100%);text-align:center;border-top:1px solid var(--border-color);border-bottom:1px solid var(--border-color)}
+.catchphrase-text{font-size:clamp(1.5rem,3.5vw,2.25rem);font-weight:700;color:var(--text-primary);line-height:1.6;max-width:800px;margin:0 auto;text-shadow:0 0 15px rgba(0,212,255,.4)}
+.event-details{padding:80px 20px;background:var(--bg-deep)}
+.details-list{max-width:700px;margin:0 auto}
+.detail-item{display:flex;flex-wrap:wrap;padding:24px;margin-bottom:20px;background:rgba(123,44,191,.05);border:1px solid rgba(123,44,191,.3);border-radius:8px;transition:all .3s ease}
+.detail-item:hover{background:rgba(123,44,191,.1);border-color:var(--accent-purple-light);box-shadow:0 0 20px rgba(123,44,191,.3)}
+.detail-label{font-weight:700;color:var(--accent-purple-light);font-size:1.1rem;min-width:120px;margin-bottom:8px}
+.detail-value{flex:1;color:var(--text-secondary);font-size:1.1rem;display:flex;align-items:center;gap:8px}
+.detail-icon{font-size:1.2rem}
+.detail-note{color:var(--text-muted);font-size:.9em;margin-left:8px}
+.organizer{padding:80px 20px;background:var(--bg-dark);border-top:1px solid var(--border-color)}
+.organizer-info{max-width:600px;margin:0 auto;text-align:center}
+.organizer-name{font-size:1.5rem;font-weight:700;color:var(--text-primary);margin-bottom:24px}
+.organizer-contact{color:var(--text-secondary)}
+.organizer-person{font-size:1.1rem;margin-bottom:12px}
+.organizer-email a{color:var(--accent-cyan);text-decoration:none;font-size:1.1rem;transition:all .3s ease}
+.organizer-email a:hover{color:var(--text-primary);text-shadow:0 0 10px var(--accent-cyan)}
+.entry-form{padding:80px 20px;background:var(--bg-deep)}
+.form{max-width:600px;margin:0 auto}
+.form-group{margin-bottom:28px}
+.form-label{display:block;font-weight:500;color:var(--text-secondary);margin-bottom:8px;font-size:1rem}
+.required{color:var(--accent-cyan);margin-left:4px}
+.form-input,.form-textarea{width:100%;padding:14px 16px;background:rgba(255,255,255,.05);border:1px solid var(--border-color);border-radius:8px;color:var(--text-primary);font-family:var(--font-family);font-size:1rem;transition:all .3s ease}
+.form-input:focus,.form-textarea:focus{outline:none;border-color:var(--accent-cyan);background:rgba(255,255,255,.08);box-shadow:var(--shadow-glow)}
+.form-input::placeholder,.form-textarea::placeholder{color:var(--text-muted)}
+.form-textarea{resize:vertical;min-height:120px}
+.form-submit{width:100%;padding:18px 32px;background:linear-gradient(135deg,var(--accent-cyan) 0%,var(--accent-purple) 100%);border:none;border-radius:8px;color:var(--text-primary);font-family:var(--font-family);font-size:1.2rem;font-weight:700;cursor:pointer;transition:all .3s ease;box-shadow:var(--shadow-glow);margin-top:8px}
+.form-submit:hover{transform:translateY(-2px);box-shadow:var(--shadow-glow-strong)}
+.form-submit:active{transform:translateY(0)}
+.form-submit:disabled{opacity:.6;cursor:not-allowed;transform:none}
+.form-error{display:block;color:#ff6b6b;font-size:.875rem;margin-top:6px;min-height:20px}
+.form-message{margin-top:20px;padding:16px;border-radius:8px;text-align:center;font-weight:500;display:none}
+.form-message.success{display:block;background:rgba(0,212,255,.1);border:1px solid var(--accent-cyan);color:var(--accent-cyan)}
+.form-message.error{display:block;background:rgba(255,107,107,.1);border:1px solid #ff6b6b;color:#ff6b6b}
+.footer{padding:40px 20px;background:var(--bg-dark);border-top:1px solid var(--border-color);text-align:center}
+.footer-text{color:var(--text-secondary);font-size:1rem;margin-bottom:12px}
+.footer-contact a{color:var(--accent-cyan);text-decoration:none;font-size:.95rem;transition:all .3s ease}
+.footer-contact a:hover{color:var(--text-primary);text-shadow:0 0 8px var(--accent-cyan)}
+.form-input.error,.form-textarea.error{border-color:#ff6b6b;box-shadow:0 0 10px rgba(255,107,107,.3)}
+.form-radio-group{display:flex;flex-wrap:wrap;gap:16px 24px;margin-top:12px}
+.form-radio{display:inline-flex;align-items:center;gap:8px;cursor:pointer;color:var(--text-secondary);font-weight:400}
+.form-radio input{width:18px;height:18px;accent-color:var(--accent-cyan);cursor:pointer}
+@media(max-width:768px){.hero{min-height:80vh;padding:60px 20px}.target-item{flex-direction:column}.target-icon{margin-bottom:8px}.detail-item{flex-direction:column}.detail-label{min-width:auto;margin-bottom:12px}.theme-x{display:block;margin:8px 0}}
+@media(max-width:480px){.container{padding:0 16px}.hero-title{font-size:1.75rem}.hero-subtitle{font-size:1rem}.section-title{font-size:1.5rem}.target-item,.detail-item{padding:16px}}
+    </style>
+</head>
+<body>
+    <section class="hero">
+        <div class="container">
+            <h1 class="hero-title">AIとクリエイティブで<br>大垣・西美濃の未来をハックする!</h1>
+            <p class="hero-subtitle">最新技術を武器に、地域をアップデートする戦略会議。</p>
+        </div>
+        <div class="hero-bg-decoration"></div>
+    </section>
+    <section class="theme">
+        <div class="container">
+            <h2 class="theme-text">地域創生貢献 <span class="theme-x">×</span> 新時代のWEBマーケ</h2>
+        </div>
+    </section>
+    <section class="target" id="target">
+        <div class="container">
+            <h2 class="section-title">こんな方におすすめ！</h2>
+            <ul class="target-list">
+                <li class="target-item"><span class="target-icon">◆</span><span class="target-text">生成AI、SNS、WEBマーケティングの最新トレンドを知りたい方</span></li>
+                <li class="target-item"><span class="target-icon">◆</span><span class="target-text">デザイナー、クリエイター、WEB制作会社、広告代理店などの事業をされている方</span></li>
+                <li class="target-item"><span class="target-icon">◆</span><span class="target-text">経営されている方</span></li>
+                <li class="target-item"><span class="target-icon">◆</span><span class="target-text">地域貢献に関心があり、デジタルスキルで新しい価値を創出したい方</span></li>
+                <li class="target-item"><span class="target-icon">◆</span><span class="target-text">同世代のクリエイティブな仲間と出会い刺激し合いたい方</span></li>
+            </ul>
+        </div>
+    </section>
+    <section class="catchphrase">
+        <div class="container">
+            <p class="catchphrase-text">「地方だからできない」じゃない。<br>「地方だから面白い!」</p>
+        </div>
+    </section>
+    <section class="event-details" id="details">
+        <div class="container">
+            <h2 class="section-title">イベント詳細</h2>
+            <dl class="details-list">
+                <div class="detail-item">
+                    <dt class="detail-label">日時</dt>
+                    <dd class="detail-value"><time datetime="2025-04-14T19:00">4/14(火) 19:00〜21:00</time> <span class="detail-icon">🔥</span></dd>
+                </div>
+                <div class="detail-item">
+                    <dt class="detail-label">会場</dt>
+                    <dd class="detail-value">HARIS COURT 大垣</dd>
+                </div>
+                <div class="detail-item">
+                    <dt class="detail-label">住所</dt>
+                    <dd class="detail-value">岐阜県大垣市中ノ江2-35-1</dd>
+                </div>
+                <div class="detail-item">
+                    <dt class="detail-label">参加費</dt>
+                    <dd class="detail-value">3,000円<span class="detail-note">(軽食付き)</span></dd>
+                </div>
+            </dl>
+        </div>
+    </section>
+    <section class="organizer" id="organizer">
+        <div class="container">
+            <h2 class="section-title">主催</h2>
+            <div class="organizer-info">
+                <p class="organizer-name">公益社団法人 大垣青年会議所</p>
+                <div class="organizer-contact">
+                    <p class="organizer-person">担当: 佐々木掌子</p>
+                    <p class="organizer-email"><a href="mailto:leafgift.226@gmail.com">leafgift.226@gmail.com</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="entry-form" id="entry">
+        <div class="container">
+            <h2 class="section-title">今すぐエントリー!!</h2>
+            <form id="entryForm" class="form" novalidate>
+                <div class="form-group">
+                    <label for="name" class="form-label">お名前 <span class="required">*</span></label>
+                    <input type="text" id="name" name="name" class="form-input" required>
+                    <span class="form-error" id="nameError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="contact" class="form-label">連絡先 <span class="required">*</span></label>
+                    <input type="tel" id="contact" name="contact" class="form-input" placeholder="電話番号" required>
+                    <span class="form-error" id="contactError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="email" class="form-label">メールアドレス <span class="required">*</span></label>
+                    <input type="email" id="email" name="email" class="form-input" required>
+                    <span class="form-error" id="emailError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="company" class="form-label">社名</label>
+                    <input type="text" id="company" name="company" class="form-input">
+                </div>
+                <div class="form-group">
+                    <label for="business" class="form-label">事業内容</label>
+                    <textarea id="business" name="business" class="form-textarea" rows="4" placeholder="主な事業内容をご記入ください"></textarea>
+                </div>
+                <div class="form-group">
+                    <span class="form-label">異業種交流会の趣旨に合う事業の方はプレゼン可能か？</span>
+                    <div class="form-radio-group">
+                        <label class="form-radio"><input type="radio" name="presentation" value="可能"> 可能</label>
+                        <label class="form-radio"><input type="radio" name="presentation" value="不可"> 不可</label>
+                        <label class="form-radio"><input type="radio" name="presentation" value="検討したい"> 検討したい</label>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="wanted_industry" class="form-label">繋がりたい業種</label>
+                    <input type="text" id="wanted_industry" name="wanted_industry" class="form-input" placeholder="例：IT、飲食、小売など">
+                </div>
+                <div class="form-group">
+                    <label for="referrer" class="form-label">紹介者</label>
+                    <input type="text" id="referrer" name="referrer" class="form-input" placeholder="ご紹介者がいればご記入ください">
+                </div>
+                <button type="submit" class="form-submit">エントリーする</button>
+                <div class="form-message" id="formMessage"></div>
+            </form>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-text">公益社団法人 大垣青年会議所</p>
+            <p class="footer-contact"><a href="mailto:leafgift.226@gmail.com">お問い合わせ</a></p>
+        </div>
+    </footer>
+    <script>
+document.addEventListener('DOMContentLoaded',function(){
+var form=document.getElementById('entryForm'),formMessage=document.getElementById('formMessage'),nameInput=document.getElementById('name'),contactInput=document.getElementById('contact'),emailInput=document.getElementById('email'),nameError=document.getElementById('nameError'),contactError=document.getElementById('contactError'),emailError=document.getElementById('emailError');
+function validateName(name){if(!name||!name.trim().length)return 'お名前を入力してください';if(name.trim().length<2)return 'お名前は2文字以上で入力してください';return '';}
+function validateContact(contact){if(!contact||!contact.trim().length)return '連絡先を入力してください';if(contact.trim().length<10)return '連絡先を正しく入力してください';return '';}
+function validateEmail(email){if(!email||!email.trim().length)return 'メールアドレスを入力してください';if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))return '正しいメールアドレスを入力してください';return '';}
+nameInput.addEventListener('blur',function(){var e=validateName(this.value);nameError.textContent=e;this.classList.toggle('error',!!e);});
+contactInput.addEventListener('blur',function(){var e=validateContact(this.value);contactError.textContent=e;this.classList.toggle('error',!!e);});
+emailInput.addEventListener('blur',function(){var e=validateEmail(this.value);emailError.textContent=e;this.classList.toggle('error',!!e);});
+form.addEventListener('submit',async function(ev){
+ev.preventDefault();
+nameError.textContent='';contactError.textContent='';emailError.textContent='';formMessage.className='form-message';formMessage.textContent='';
+var name=nameInput.value.trim(),contact=contactInput.value.trim(),email=emailInput.value.trim(),company=document.getElementById('company').value.trim(),business=document.getElementById('business').value.trim(),presentationEl=form.querySelector('input[name="presentation"]:checked'),presentation=presentationEl?presentationEl.value:'',wantedIndustry=document.getElementById('wanted_industry').value.trim(),referrer=document.getElementById('referrer').value.trim();
+if(validateName(name)){nameError.textContent=validateName(name);nameInput.classList.add('error');nameInput.focus();return;}
+if(validateContact(contact)){contactError.textContent=validateContact(contact);contactInput.classList.add('error');contactInput.focus();return;}
+if(validateEmail(email)){emailError.textContent=validateEmail(email);emailInput.classList.add('error');emailInput.focus();return;}
+var btn=form.querySelector('.form-submit');btn.disabled=true;btn.textContent='送信中...';
+var formActionUrl='';
+try{
+if(!formActionUrl){
+console.log('フォームデータ:',{name:name,contact:contact,email:email,company:company||'(未入力)',business:business||'(未入力)',presentation:presentation||'(未選択)',wanted_industry:wantedIndustry||'(未入力)',referrer:referrer||'(未入力)'});
+formMessage.className='form-message success';formMessage.textContent='送信先が設定されていません。README.mdを参照して送信先を設定してください。';
+form.reset();btn.disabled=false;btn.textContent='エントリーする';return;
+}
+var r=await fetch(formActionUrl,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:name,contact:contact,email:email,company:company||'',business:business||'',presentation:presentation||'',wanted_industry:wantedIndustry||'',referrer:referrer||''})});
+if(r.ok){formMessage.className='form-message success';formMessage.textContent='エントリーが完了しました！ご参加ありがとうございます。';form.reset();formMessage.scrollIntoView({behavior:'smooth',block:'nearest'});}else throw new Error('送信に失敗しました');
+}catch(err){
+console.error('送信エラー:',err);formMessage.className='form-message error';formMessage.textContent='送信に失敗しました。しばらく時間をおいて再度お試しください。';formMessage.scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+btn.disabled=false;btn.textContent='エントリーする';
+});
+});
+    </script>
+</body>
+</html>
